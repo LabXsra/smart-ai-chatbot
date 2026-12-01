@@ -1,4 +1,4 @@
-# AI Web Chatbot
+# ConVO Bot
 
 An AI-powered chatbot web application built using Python, Flask, HTML, CSS, and JavaScript.
 
